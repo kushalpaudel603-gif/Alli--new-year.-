@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241a3c">
+<title>A Little World for Alli ♡</title>
+<style>
+:root{--night:#211832;--lav:#bca5ee;--pink:#f6bfd8;--cream:#fff8f4;--ink:#352849}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--night);color:var(--cream);font-family:Georgia,serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 75%,#684c80 0,#342448 43%,#1d172e 100%)}
+.stars,.stars:before,.stars:after{position:absolute;inset:0;content:"";pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#e8d9ff 1px,transparent 1.5px);background-size:91px 91px,137px 137px;background-position:0 0,40px 30px;opacity:.45;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.85;transform:translateY(-8px)}}
+.hero-inner{position:relative;z-index:2;max-width:760px}.eyebrow{letter-spacing:.24em;text-transform:uppercase;font:11px Arial,sans-serif;color:#e7d8ff}
+h1{font-size:clamp(42px,9vw,82px);font-weight:normal;line-height:1.04;margin:18px 0;color:#fff4fb;text-shadow:0 5px 30px #d8a9ff55}
+.subtitle{font-size:clamp(16px,3vw,21px);line-height:1.6;color:#e9dff5;max-width:540px;margin:0 auto 26px}
+.primary,.ghost{border:1px solid #f4d7eb;border-radius:999px;padding:13px 23px;background:#f7d7e8;color:#3c294a;box-shadow:0 8px 30px #120d1e55}.ghost{background:transparent;color:#fff;margin:8px}
+.lily{font-size:46px;display:block;filter:drop-shadow(0 0 14px #fff);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-13px) rotate(5deg)}}
+section{padding:76px 20px;max-width:1000px;margin:auto}.section-kicker{text-transform:uppercase;letter-spacing:.2em;font:11px Arial,sans-serif;color:#d5b9fa;text-align:center}
+h2{text-align:center;font-weight:normal;font-size:clamp(30px,6vw,48px);margin:12px 0 18px}.intro{text-align:center;line-height:1.7;color:#e2d8ed;max-width:650px;margin:0 auto 34px}
+.characters{display:flex;justify-content:center;align-items:end;gap:clamp(25px,8vw,100px);padding:28px 0 8px;flex-wrap:wrap}
+.person{text-align:center;min-width:125px}.avatar{height:190px;width:132px;position:relative;margin:auto;filter:drop-shadow(0 18px 18px #100b1b88);animation:bob 3.5s ease-in-out infinite}
+.person:nth-child(2) .avatar{animation-delay:-1.7s}@keyframes bob{50%{transform:translateY(-9px)}}
+.head{position:absolute;width:79px;height:83px;border-radius:48% 48% 44% 44%;top:14px;left:27px;background:linear-gradient(135deg,#f6c9a9,#bd806e);box-shadow:inset -8px -5px 0 #9b5f5b22}
+.hair{position:absolute;top:5px;left:23px;width:88px;height:55px;border-radius:55% 50% 30% 30%;background:#34232b;z-index:2;transform:rotate(-4deg)}
+.person.girl .hair{background:#35222d;height:64px;border-radius:55% 55% 40% 40%}
+.eye{position:absolute;top:48px;width:6px;height:8px;border-radius:50%;background:#33212a;z-index:3}.eye.left{left:49px}.eye.right{left:78px}
+.smile{position:absolute;z-index:3;top:67px;left:59px;width:17px;height:8px;border-bottom:2px solid #8b424e;border-radius:50%}
+.body{position:absolute;top:91px;left:23px;width:87px;height:88px;border-radius:30px 30px 17px 17px;background:linear-gradient(120deg,#b6a0ec,#7863b6);box-shadow:inset -9px -4px 0 #30234a22}
+.girl .body{background:linear-gradient(120deg,#f4c1d8,#c87fae)}
+.legs{position:absolute;top:162px;left:39px;width:58px;height:27px;border-left:14px solid #d5b8a7;border-right:14px solid #d5b8a7;border-radius:0 0 8px 8px}
+.person-name{margin-top:8px;color:#f7e9ff;font-size:17px}
+.together{font-size:25px;color:#f6c8df;align-self:center;padding-bottom:45px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card{background:#ffffff0d;border:1px solid #ffffff20;border-radius:20px;padding:22px;text-align:center;backdrop-filter:blur(8px)}.card .emoji{font-size:34px}.card h3{font-weight:normal;margin:10px 0 6px}.card p{color:#e1d6ed;line-height:1.55;font:14px/1.6 Arial,sans-serif}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.photo{min-height:170px;border-radius:18px;border:1px dashed #d7c4ed88;background:linear-gradient(135deg,#69527d,#392a4c);display:grid;place-items:center;text-align:center;padding:12px;overflow:hidden;color:#f7e8ff}.photo img{width:100%;height:100%;min-height:170px;object-fit:cover;display:block}.photo small{display:block;font:12px Arial,sans-serif;opacity:.8;margin-top:6px}
+.letter{max-width:700px;margin:auto;padding:30px clamp(20px,5vw,46px);border:1px solid #f3d9ed55;border-radius:22px;background:linear-gradient(145deg,#ffffff12,#ffffff06);font-size:18px;line-height:1.85;color:#f5eafa}.letter p{margin:0 0 15px}.signature{color:#f4c5dc;font-style:italic}
+.final{text-align:center;padding-bottom:95px}.final h2{color:#ffe2f1}.footer{text-align:center;padding:25px;color:#b9a9c9;font:12px Arial,sans-serif}
+@media(max-width:520px){.gallery{grid-template-columns:1fr 1fr}.photo{min-height:130px}.photo img{min-height:130px}.avatar{transform:scale(.9);transform-origin:bottom center}}
+</style>
+</head>
+<body>
+<header class="hero" id="home"><div class="stars"></div><div class="hero-inner">
+<span class="lily">⚜️</span><div class="eyebrow">A tiny universe made with love</div>
+<h1>For Alli ♡</h1><p class="subtitle">A little place filled with your favourite things, our memories, and the wishes I’m carrying into 2027.</p>
+<button class="primary" onclick="document.getElementById('world').scrollIntoView({behavior:'smooth'})">Enter our little world ✨</button>
+</div></header>
+<section id="world"><div class="section-kicker">Two people · one little story</div><h2>Our little universe</h2><p class="intro">Different cities, different days, but somehow we became part of each other’s story. Here’s a tiny world for us.</p>
+<div class="characters">
+<div class="person boy"><div class="avatar"><div class="hair"></div><div class="head"></div><i class="eye left"></i><i class="eye right"></i><i class="smile"></i><div class="body"></div><div class="legs"></div></div><div class="person-name">Me ♡</div></div>
+<div class="together">♡</div>
+<div class="person girl"><div class="avatar"><div class="hair"></div><div class="head"></div><i class="eye left"></i><i class="eye right"></i><i class="smile"></i><div class="body"></div><div class="legs"></div></div><div class="person-name">Alli ♡</div></div>
+</div></section>
+<section><div class="section-kicker">A few things that make you, you</div><h2>Your little favourites</h2><p class="intro">A few of your favourite things, gathered in one place. You can change these cards to match her real favourites.</p>
+<div class="cards">
+<div class="card"><div class="emoji">🤍🌸</div><h3>Lilies</h3><p>Soft, elegant and beautiful — a little reminder of you.</p></div>
+<div class="card"><div class="emoji">🏔️</div><h3>Mountain views</h3><p>Peaceful skies, beautiful views and moments worth keeping.</p></div>
+<div class="card"><div class="emoji">🎶</div><h3>Music & concerts</h3><p>All the songs, lights and happy memories waiting to happen.</p></div>
+<div class="card"><div class="emoji">✨</div><h3>Little adventures</h3><p>New places, new memories and stories we’ll tell someday.</p></div>
+</div></section>
+<section><div class="section-kicker">Our memories</div><h2>Little moments, kept forever</h2><p class="intro">Replace these four spaces with your favourite photos. Add the photo files to the <b>assets</b> folder and use the filenames shown in the guide.</p>
+<div class="gallery">
+<div class="photo"><div>📷<br>Our photo one<small>Replace with photo1.jpg</small></div></div>
+<div class="photo"><div>💌<br>A favourite memory<small>Replace with photo2.jpg</small></div></div>
+<div class="photo"><div>🌷<br>A moment to remember<small>Replace with photo3.jpg</small></div></div>
+<div class="photo"><div>🌙<br>One more memory<small>Replace with photo4.jpg</small></div></div>
+</div></section>
+<section><div class="section-kicker">A note for the new year</div><h2>My wishes for us in 2027</h2>
+<div class="letter">
+<p>Dear Alli,</p>
+<p>As 2027 begins, I hope it brings you happiness, peace, good health and countless reasons to smile. I hope you get closer to every dream you carry in your heart.</p>
+<p>For us, I wish for more patience, more understanding, more laughter and more beautiful memories. We may not be able to be in the same place every day, but I hope we keep choosing to understand each other and grow together.</p>
+<p>And one wish I’m keeping close: that one day, we’ll welcome a new year side by side instead of through a screen.</p>
+<p>Thank you for being a special part of my life. Whatever 2027 brings, I hope it gives us many little reasons to be happy together.</p>
+<p class="signature">Happy New Year, Alli. Always cheering for you. ♡</p>
+</div></section>
+<section class="final"><span class="lily">🤍🌸</span><h2>Here's to our 2027</h2><p class="intro">One day, the distance will be a story we tell — and the memories will be ours to keep.</p>
+<button class="ghost" id="musicBtn" onclick="toggleMusic()">♫ Play our little melody</button><p style="font:12px Arial,sans-serif;color:#cbbbd8">Tap to play or pause a soft original melody.</p></section>
+<div class="footer">Made with care, just for Alli · 2027 ♡</div>
+<script>
+let audioCtx=null, playing=false, timer=null, note=0;
+const melody=[261.63,329.63,392,329.63,293.66,349.23,440,349.23,261.63,329.63,392,523.25];
+function tone(freq){if(!audioCtx)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(0.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.055,audioCtx.currentTime+.08);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.75);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.8)}
+function toggleMusic(){const btn=document.getElementById('musicBtn');if(!playing){audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();audioCtx.resume();playing=true;btn.textContent='♫ Pause our little melody';tone(melody[note++%melody.length]);timer=setInterval(()=>tone(melody[note++%melody.length]),650)}else{playing=false;clearInterval(timer);btn.textContent='♫ Play our little melody'}}
+</script>
+</body></html>
